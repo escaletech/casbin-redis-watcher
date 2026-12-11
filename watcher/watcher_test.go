@@ -93,7 +93,7 @@ func TestWatcher(t *testing.T) {
 			_, err := watcher.New(watcher.Options{
 				RedisURL: "not a redis URL",
 			})
-			assert.EqualError(t, err, "invalid redis URL scheme: ")
+			assert.EqualError(t, err, "redis: invalid URL scheme: ")
 		})
 
 		t.Run("Redis address of inexistent server", func(t *testing.T) {
